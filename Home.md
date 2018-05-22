@@ -19,3 +19,5 @@ The main point is to memorize through fast drilling translations and pronunciati
     Answer could be 女の子 or 少女 since both are girl but based on note, the answer would be 少女 since 少女 is more formal 
     over 女の子.
 > 
+7. ability to register, login, and logout
+8. will track correct answer streak for vocabulary
